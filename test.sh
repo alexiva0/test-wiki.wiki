@@ -1,5 +1,7 @@
 #!/usr/bin/env bash
 
+MY_TEMP_GH_TOKEN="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"
+
 echo "Some update" >> Home.md
 git config --local user.email "action@github.com"
 git config --local user.name "GitHub Action"
