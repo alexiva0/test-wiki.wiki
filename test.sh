@@ -8,6 +8,6 @@ git commit -m "Add changes"
 
 repo="https://alexiva0:${MY_TEMP_GH_TOKEN}@github.com/alexiva0/test-wiki.wiki.git"
 
-echo repo
+echo "${repo}"
 
-git push ${repo} HEAD:master
+git push "${repo}" HEAD:master
