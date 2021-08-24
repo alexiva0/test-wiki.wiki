@@ -5,4 +5,9 @@ git config --local user.email "action@github.com"
 git config --local user.name "GitHub Action"
 git add .
 git commit -m "Add changes"
-git push "https://alexiva0:${MY_TEMP_GH_TOKEN}@github.com/alexiva0/test-wiki.wiki.git" HEAD:master
+
+repo="https://alexiva0:${MY_TEMP_GH_TOKEN}@github.com/alexiva0/test-wiki.wiki.git"
+
+echo repo
+
+git push ${repo} HEAD:master
