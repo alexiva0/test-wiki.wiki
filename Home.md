@@ -1,1 +1,1 @@
-My own cool text
+My own cool text pushed with GITHUB_TOKEN
